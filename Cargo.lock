@@ -860,9 +860,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit"
-version = "0.10.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "38c003088a1d770ec5d8aaae17a76105e2f1f59c14760503c5e05bb5d77010b3"
+checksum = "ad6b81f7e7cdf09109884ed56fb9c43cf4c06829ed0fab3e4208cd4e50c91929"
 dependencies = [
  "anyhow",
  "game-toolkit-assets",
@@ -875,9 +875,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-assets"
-version = "0.10.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b6dbef9fe075e435313b6b6d69e7de17c12a7509dfcb07c5766eb9aa686715f"
+checksum = "8696cf3f3aad2b4ee3c831d0f125f6557619cf50cb7de02dc9cde3306441dfb6"
 dependencies = [
  "anyhow",
  "js-sys",
@@ -890,9 +890,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-audio"
-version = "0.10.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "94ef57d9629b8cf1ea94f007d6ef95720e25cf2300f560621a397c09c5e4fc59"
+checksum = "3680a2916a8523dde265e819f46775ae577e3abf85006b8f73291d460a888b2d"
 dependencies = [
  "anyhow",
  "kira",
@@ -901,9 +901,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-core"
-version = "0.10.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a2ef9d9fde46caa692b117855e6ca9956b6769f8e8f831e726a0ae4315370d7b"
+checksum = "dcb89b9beb9d6b984874564a620556003965086e0c30c46b28df0a52a487b973"
 dependencies = [
  "anyhow",
  "game-toolkit-assets",
@@ -923,9 +923,9 @@ dependencies = [
 
 [[package]]
 name = "game-toolkit-gfx"
-version = "0.10.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1b237f02bfa4e51b272ff9df74fc43d6ec8797acb063beb06d983a0fbfd20a2a"
+checksum = "53b614c3a3a30a6f57856ba8f28ae269ae146480ed13749c61b0900a05eace4e"
 dependencies = [
  "anyhow",
  "bytemuck",
@@ -933,15 +933,16 @@ dependencies = [
  "image",
  "log",
  "miniscreenshot-wgpu",
+ "web-time",
  "wgpu",
  "winit",
 ]
 
 [[package]]
 name = "game-toolkit-input"
-version = "0.10.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c798ee90973014d8e4d0c4c01f5d16450cb3ed6ee1e17c787accfa7e4ef8f5ed"
+checksum = "304810f4e9c719746251d4c844017026b87ac9696df0b42bcac4a40441489bc1"
 dependencies = [
  "gilrs",
  "log",
@@ -1636,9 +1637,9 @@ dependencies = [
 
 [[package]]
 name = "notify"
-version = "8.2.1"
+version = "9.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "82f812702fbc75d35416d3f884e04925be7e9498f4eceea2e24ba34559284674"
+checksum = "5482d5bd11b91a337521980e5d52fe115bdccfb4c217099daaf0abd69159dc4e"
 dependencies = [
  "bitflags 2.13.2",
  "inotify",
@@ -1651,13 +1652,14 @@ dependencies = [
  "objc2-core-services",
  "walkdir",
  "windows-sys 0.61.2",
+ "xxhash-rust",
 ]
 
 [[package]]
 name = "notify-types"
-version = "2.2.0"
+version = "2.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0a437a9308232ce794b1e7fdf540d38ea37efc3c73492640c13b4c8568b8f108"
+checksum = "cbd044e85df3d939d8e32a1c35a3b737c7d0a4eeb7acd737bd207644e00f4e5f"
 dependencies = [
  "bitflags 2.13.2",
 ]
@@ -3808,6 +3810,12 @@ name = "xml-rs"
 version = "0.8.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
+
+[[package]]
+name = "xxhash-rust"
+version = "0.8.21"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "40de123dbb523ebcc00d61ec01840ad192578afc378d859f3429caa38308fad5"
 
 [[package]]
 name = "yazi"

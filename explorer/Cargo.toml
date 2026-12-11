@@ -12,7 +12,7 @@ path = "src/main.rs"
 
 [dependencies]
 elite = { path = ".." }
-game-toolkit = "0.10"
+game-toolkit = "0.13"
 font8x8 = { version = "0.3", default-features = false }
 env_logger = "0.11"
 
